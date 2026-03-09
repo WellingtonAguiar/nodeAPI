@@ -1,0 +1,23 @@
+{
+  "name": "apinode",
+  "version": "1.0.0",
+  "description": "api em node e javascript",
+  "license": "ISC",
+  "author": "Wellington Aguiar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "prisma": "^7.4.2"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.4.2",
+    "@prisma/client": "^7.4.2",
+    "express": "^5.2.1",
+    "knex": "^3.1.0",
+    "pg": "^8.20.0"
+  }
+}
